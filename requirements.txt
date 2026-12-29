@@ -1,0 +1,8 @@
+polars==1.42.1
+pandas
+numpy
+pyarrow
+scikit-learn
+xgboost
+matplotlib
+joblib

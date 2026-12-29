@@ -1,0 +1,6 @@
+*.gz
+*.zip
+*.parquet
+*.pkl
+*.csv
+.ipynb_checkpoints/
